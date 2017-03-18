@@ -5,7 +5,9 @@
 3. Connect your device to your computer  
 4. Start your project via "react-native run-android" (make sure there is no other android device connected an no emulator running)  
 
+
 If you now have problems regarding server connection via port 8081, do the following:  
 1. Open dev settings from the app: shake your device -> dev settings  
 2. ??? (**TODO**) -> type in your computers ip address and the port 8081  
 3. Retry starting your project  
+Source: https://facebook.github.io/react-native/docs/running-on-device.html - Method 2: Connect via Wi-Fi
