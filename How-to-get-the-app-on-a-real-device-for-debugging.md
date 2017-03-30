@@ -8,7 +8,7 @@
 
 If you now have problems regarding server connection via port 8081, do the following:  
 1. Open dev settings from the app: shake your device -> dev settings  
-2. ??? (**TODO**) -> type in your computers ip address and the port 8081  
-3. Retry starting your project  
+2. "Debug server host & port for device" -> type in your computers ip address and the port 8081 (e.g. 192.168.0.27:8081)  
+3. Restart the app on your device.
 
 Source: https://facebook.github.io/react-native/docs/running-on-device.html - Method 2: Connect via Wi-Fi
